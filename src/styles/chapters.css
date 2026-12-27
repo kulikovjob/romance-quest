@@ -1,0 +1,176 @@
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+.fade-in {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+.shake {
+  animation: shake 0.4s ease;
+}
+
+.chapter-badge {
+  display: inline-block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent);
+  background: rgba(167, 139, 250, 0.12);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+}
+
+.chapter-title {
+  font-size: 28px;
+  margin-bottom: 12px;
+  line-height: 1.25;
+}
+
+.chapter-subtitle {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.rules-list {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 24px 0 30px;
+}
+
+.rule-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 12px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #e5e7eb;
+}
+
+.rule-icon {
+  font-size: 18px;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.quest-input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--card-border);
+  color: #fff;
+  font-size: 16px;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  margin-bottom: 12px;
+}
+
+.quest-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.2);
+}
+
+.quest-input.input-error {
+  border-color: var(--error);
+}
+
+.feedback-text {
+  font-size: 13.5px;
+  min-height: 20px;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.feedback-error {
+  color: var(--error);
+}
+
+.feedback-hint {
+  background: rgba(167, 139, 250, 0.08);
+  border: 1px dashed rgba(167, 139, 250, 0.4);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  font-size: 13.5px;
+  color: #ddd6fe;
+  line-height: 1.5;
+}
+
+.success-message {
+  font-size: 15px;
+  color: #d1fae5;
+  background: rgba(52, 211, 153, 0.1);
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+/* Увеличенные шрифты и поля для ПК */
+@media (min-width: 768px) {
+  .chapter-badge {
+    font-size: 12px;
+    padding: 7px 16px;
+    margin-bottom: 22px;
+  }
+
+  .chapter-title {
+    font-size: 38px;
+    margin-bottom: 16px;
+  }
+
+  .chapter-subtitle {
+    font-size: 17px;
+    margin-bottom: 30px;
+  }
+
+  .rule-item {
+    font-size: 16px;
+    padding: 16px 18px;
+    gap: 14px;
+  }
+
+  .rule-icon {
+    font-size: 20px;
+  }
+
+  .quest-input {
+    font-size: 18px;
+    padding: 16px 20px;
+  }
+
+  .feedback-text,
+  .feedback-hint {
+    font-size: 15px;
+  }
+
+  .success-message {
+    font-size: 17px;
+    padding: 20px;
+  }
+}
